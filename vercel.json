@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/api/:path*",
+      "destination": "https://dldeh0kzac5gw.cloudfront.net/:path*"
+    },
+    {
       "source": "/(.*)",
       "destination": "/index.html"
     }
